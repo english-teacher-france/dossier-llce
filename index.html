@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Guide pratique du dossier personnel en LLCER anglais (Première & Terminale) : trois critères, œuvres intégrales, pistes de sujets, problématique, composition du dossier et checklist." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Mon Dossier LLCE — Guide Première & Terminale" />
+  <meta property="og:description" content="Trouver une problématique, relier ses documents au programme et préparer son dossier personnel en LLCER anglais." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>Mon Dossier LLCE — Guide Première &amp; Terminale</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#accueil" class="brand">
+        <span class="brand-badge">LLCE</span>
+        <span>Mon Dossier LLCE</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#criteres">3 critères</a>
+        <a href="#oeuvres">Œuvres</a>
+        <a href="#sujets">Pistes de sujets</a>
+        <a href="#problematique">Problématique</a>
+        <a href="#composition">Composition</a>
+        <a href="#checklist">Checklist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <p class="hero-tag">LLCER Anglais • Première &amp; Terminale</p>
+        <h1>Mon Dossier LLCE — Première &amp; Terminale</h1>
+        <p class="hero-subtitle">
+          Trouver un fil conducteur, relier des œuvres et des documents au programme, et préparer son dossier personnel pour l’oral du baccalauréat.
+        </p>
+        <div class="hero-actions">
+          <a href="#sujets" class="btn btn-primary">Explorer les pistes de sujets</a>
+          <a href="#checklist" class="btn btn-secondary">Vérifier mon dossier</a>
+        </div>
+        <p class="hero-meta">Repères et programmes officiels consultés en décembre 2026.</p>
+      </div>
+    </section>
+
+    <!-- 3 critères -->
+    <section id="criteres" class="section">
+      <div class="container">
+        <h2>Un bon dossier, ce n’est pas seulement un assemblage de documents</h2>
+        <p class="section-lead">
+          En LLCER anglais, le dossier personnel repose sur une réflexion littéraire, artistique et culturelle. Un sujet solide répond à trois critères :
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">1</div>
+            <h3>Il s’ancre dans le monde anglophone</h3>
+            <p>Littérature, arts, histoire et sociétés des pays de langue anglaise : Royaume-Uni, États-Unis, Irlande, Canada, Australie, Inde, Caraïbes…</p>
+          </article>
+          <article class="card">
+            <div class="card-num">2</div>
+            <h3>Il pose une vraie problématique</h3>
+            <p>Au lieu de résumer des œuvres, tu explores une tension, compares des regards ou interroges une évolution (<em>How…?</em>, <em>To what extent…?</em>, <em>In what ways…?</em>).</p>
+          </article>
+          <article class="card">
+            <div class="card-num">3</div>
+            <h3>Il croise des documents variés et une œuvre intégrale</h3>
+            <p>Tu relies des textes littéraires, des documents non littéraires et/ou iconographiques, en t’appuyant sur au moins une œuvre intégrale du programme.</p>
+          </article>
+        </div>
+        <div class="tip-box">
+          <strong>Astuce :</strong> pars d’une scène, d’un poème, d’une image ou d’un personnage marquant, puis demande-toi : <em>«&nbsp;Quelle question humaine, artistique ou culturelle révèle-t-il&nbsp;?&nbsp;»</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- Œuvres intégrales -->
+    <section id="oeuvres" class="section section-alt">
+      <div class="container">
+        <h2>Œuvres intégrales au programme limitatif</h2>
+        <p class="section-lead">
+          Ton dossier doit s’appuyer sur au moins une œuvre intégrale étudiée pendant le cycle terminal (représentée par un extrait ou une illustration).
+        </p>
+        <details class="works-accordion">
+          <summary class="works-accordion-summary">
+            Consulter la liste des œuvres intégrales au programme (Première &amp; Terminale)
+          </summary>
+          <div id="whole-works" class="works-accordion-content">
+            <p class="loading">Chargement des œuvres...</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Explorateur de pistes -->
+    <section id="sujets" class="section">
+      <div class="container">
+        <h2>Explorer les thématiques et pistes de sujets</h2>
+        <p class="section-lead">
+          Filtre par niveau (Première ou Terminale), par thématique ou cherche un mot-clé (pays, thème, notion) pour trouver une amorce adaptée à chaque axe du programme.
+        </p>
+
+        <div class="level-filter">
+          <div id="level-tabs" class="tabs" role="tablist" aria-label="Filtrer par niveau">
+            <button class="tab active" data-level="all" role="tab" aria-selected="true">Tous les niveaux</button>
+            <button class="tab" data-level="premiere" role="tab" aria-selected="false">Première</button>
+            <button class="tab" data-level="terminale" role="tab" aria-selected="false">Terminale</button>
+          </div>
+        </div>
+
+        <div class="filters">
+          <div id="theme-tabs" class="tabs" role="tablist" aria-label="Filtrer par thématique">
+            <button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>
+          </div>
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">Rechercher une piste, un pays ou un mot-clé</label>
+            <input id="search-input" type="search" placeholder="Rechercher (ex : dystopie, migration, satire)..." />
+          </div>
+        </div>
+
+        <div id="ideas-list">
+          <p class="loading">Chargement des pistes de sujets...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformer une idée en problématique -->
+    <section id="problematique" class="section section-alt">
+      <div class="container">
+        <h2>Transformer une intuition en problématique</h2>
+        <p class="section-lead">
+          Une bonne problématique met en tension des points de vue, donne une direction à ton corpus et appelle une réponse nuancée en anglais.
+        </p>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <span class="badge badge-bad">Trop large</span>
+            <p>«&nbsp;Identity in the United States&nbsp;»</p>
+          </div>
+          <div class="compare-card good">
+            <span class="badge badge-good">Mieux délimité</span>
+            <p>«&nbsp;How do contemporary coming-of-age stories challenge the idea of a fixed identity?&nbsp;»</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="mini-card">
+            <h3>1. Partir d’une trace</h3>
+            <p>Une scène, une image, une voix, un lieu ou un désaccord qui te donne envie d’en savoir plus.</p>
+          </div>
+          <div class="mini-card">
+            <h3>2. Nommer la tension</h3>
+            <p>Qui parle ? Qui est représenté ? Qu’est-ce qui s’oppose, évolue ou demeure invisible ?</p>
+          </div>
+          <div class="mini-card">
+            <h3>3. Resserrer l’angle</h3>
+            <p>Précise le contexte, l’époque, le genre, le territoire ou les œuvres que tu vas étudier.</p>
+          </div>
+          <div class="mini-card">
+            <h3>4. Tester la question</h3>
+            <p>Peux-tu y répondre par une réflexion nuancée, appuyée sur tes documents et en anglais ?</p>
+          </div>
+        </div>
+
+        <div class="tip-box">
+          <strong>Formulations utiles :</strong> <em>To what extent does…?</em> • <em>How does … challenge / reshape …?</em> • <em>In what ways can … be seen as …?</em> • <em>What is at stake when …?</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- Composition du dossier -->
+    <section id="composition" class="section">
+      <div class="container">
+        <h2>Composition d’un dossier LLCE valide</h2>
+        <p class="section-lead">
+          Un dossier personnel contient <strong>6 à 8 documents</strong> textuels et/ou iconographiques, choisis librement en lien avec le programme du cycle terminal.
+        </p>
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-num">1+</div>
+            <h3>Au moins une œuvre intégrale</h3>
+            <p>Étudiée pendant le cycle terminal, représentée dans le dossier par un extrait ou une illustration.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">2+</div>
+            <h3>Au moins deux textes littéraires</h3>
+            <p>Roman, poésie, théâtre, récit, essai littéraire… Pense à bien situer chaque extrait.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">1+</div>
+            <h3>Au moins un texte non littéraire</h3>
+            <p>Article de presse, discours, essai : précise l’auteur, le média, la date et le contexte.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">≤ 2</div>
+            <h3>Au plus deux œuvres d’art visuel</h3>
+            <p>Affiche, caricature, dessin, extrait de film, peinture, photographie… Référence indispensable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist interactive -->
+    <section id="checklist" class="section section-alt">
+      <div class="container">
+        <div class="checklist-header">
+          <div>
+            <h2>Checklist de validation avant l’oral</h2>
+            <p class="section-lead">Coche chaque critère pour vérifier si ton dossier est prêt. Ta progression est sauvegardée automatiquement sur cet appareil.</p>
+          </div>
+          <div class="progress-box">
+            <span id="checklist-count">0 / 8</span>
+            <button id="reset-checklist" class="btn-link" type="button">Réinitialiser</button>
+          </div>
+        </div>
+
+        <div id="checklist-container" class="checklist-grid">
+          <p class="loading">Chargement de la checklist...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sources officielles -->
+    <section id="sources" class="section">
+      <div class="container">
+        <h2>Textes officiels et ressources</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Programmes LLCER</h3>
+            <p><a class="sujet-link" href="https://eduscol.education.gouv.fr/5814/programmes-et-ressources-en-langues-litteratures-et-cultures-etrangeres-et-regionales-voie-g" target="_blank" rel="noopener noreferrer">Éduscol · Programmes et ressources ↗</a></p>
+          </div>
+          <div class="card">
+            <h3>Épreuve de Terminale</h3>
+            <p><a class="sujet-link" href="https://www.education.gouv.fr/bo/20/Special2/MENE2001794N.htm" target="_blank" rel="noopener noreferrer">Bulletin officiel · Épreuve LLCER ↗</a></p>
+          </div>
+          <div class="card">
+            <h3>Focus dossier personnel</h3>
+            <p><a class="sujet-link" href="https://eduscol.education.gouv.fr/media/3404/download" target="_blank" rel="noopener noreferrer">Éduscol · Fiche « dossier personnel » ↗</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Guide d’aide à la préparation du dossier personnel en LLCER anglais (Première &amp; Terminale) • À adapter avec ton professeur.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+{
+  "themes": [
+    {
+      "id": "arts",
+      "niveau": "terminale",
+      "number": "01",
+      "title": "Arts et débats d’idées",
+      "subtitle": "Quand une œuvre prend position",
+      "color": "#c56d4f",
+      "description": "L’art peut contester un ordre établi, susciter la controverse ou ouvrir un espace de débat. Observe comment la forme artistique porte une idée.",
+      "axes": [
+        "Art et contestation",
+        "L’art qui fait débat",
+        "L’art du débat"
+      ],
+      "question": "Who gets to decide whether an artwork is provocative?"
+    },
+    {
+      "id": "self",
+      "niveau": "terminale",
+      "number": "02",
+      "title": "Expression et construction de soi",
+      "subtitle": "Se dire, se transformer, se raconter",
+      "color": "#d3a84f",
+      "description": "L’expression révèle autant qu’elle façonne l’identité. Récits, voix et images mettent en scène émotions, appartenances et apprentissages.",
+      "axes": [
+        "L’expression des émotions",
+        "La mise en scène de soi",
+        "L’initiation, l’apprentissage"
+      ],
+      "question": "How do stories of growing up challenge fixed ideas of identity?"
+    },
+    {
+      "id": "journeys",
+      "niveau": "terminale",
+      "number": "03",
+      "title": "Voyages, territoires, frontières",
+      "subtitle": "Partir, habiter, appartenir",
+      "color": "#668979",
+      "description": "Déplacement et frontière interrogent l’exploration, l’héritage et l’exil. Croise les expériences individuelles et les histoires des territoires.",
+      "axes": [
+        "Exploration et aventure",
+        "Ancrage et héritage",
+        "Migration et exil"
+      ],
+      "question": "How does migration reshape the meaning of home?"
+    }
+  ],
+  "ideas": [
+    {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "L’imagination créatrice et visionnaire",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Quand la science-fiction anticipe nos choix",
+      "question": "How do speculative fictions question the promises and dangers of technological progress?",
+      "hint": "Appuie-toi sur une œuvre intégrale (comme Fahrenheit 451 ou A.I. Artificial Intelligence) et confronte-la à un article ou un essai contemporain sur l’innovation."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "Imaginaires effrayants",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Le gothique et les peurs d’une société",
+      "question": "In what ways does the gothic tradition reveal hidden anxieties about power, science or the mind?",
+      "hint": "Analyse comment le décor, l’atmosphère et la narration traduisent des angoisses collectives, en croisant une nouvelle (ex. Poe) et une œuvre visuelle."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "Utopies et dystopies",
+      "country": "Monde anglophone",
+      "title": "Dystopie : avertissement ou miroir du présent ?",
+      "question": "To what extent do dystopian worlds serve as a critique of the society in which they were created?",
+      "hint": "Relie un extrait de roman ou de film dystopique à un document non littéraire (discours, article de presse) pour montrer ce que la fiction dénonce."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "L’amour et l’amitié",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Alliances improbables et barrières sociales",
+      "question": "How can friendship or love challenge social barriers and prejudices?",
+      "hint": "Étudie les dialogues et les non-dits dans une œuvre littéraire ou filmique (ex. West Side Story), puis apporte un éclairage historique ou sociologique."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "Relation entre l’individu et le groupe",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Résister à la pression du groupe",
+      "question": "What happens when an individual’s moral conscience clashes with the rules of the community?",
+      "hint": "Croise un texte littéraire (ex. Lord of the Flies ou To Kill a Mockingbird) avec un discours ou un article sur l’engagement individuel."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "La confrontation à la différence",
+      "country": "États-Unis / Irlande",
+      "title": "L’étranger, entre fascination et rejet",
+      "question": "How do encounters with otherness reshape both the outsider and the host community?",
+      "hint": "Compare deux points de vue contrastés : celui de la personne perçue comme différente et celui du groupe qui l’accueille ou l’exclut."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "arts",
+      "axis": "Art et contestation",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Art engagé et espace public",
+      "question": "How can protest art turn public space into a site of political debate?",
+      "hint": "Compare les choix visuels de l’œuvre avec son contexte d’exposition et les réactions qu’elle suscite. Choisis un artiste, une œuvre et un lieu précis."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "arts",
+      "axis": "L’art qui fait débat",
+      "country": "Monde anglophone",
+      "title": "Censure, mémoire et musée",
+      "question": "When does removing or relocating a controversial artwork become an act of censorship—or a necessary new reading?",
+      "hint": "Mets en regard des arguments opposés. Définis une institution, une œuvre et une controverse précise ; distingue l’intention de l’artiste des lectures ultérieures."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "arts",
+      "axis": "L’art du débat",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Satire et discours politique",
+      "question": "How does political satire shape public debate, and where might its limits lie?",
+      "hint": "Fais dialoguer une œuvre satirique avec une réaction, un commentaire ou un discours politique. Interroge le public visé, le ton et la liberté d’expression."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "self",
+      "axis": "L’expression des émotions",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Rendre l’intime public",
+      "question": "How do writers turn private emotion into a voice that speaks to a wider community?",
+      "hint": "Lis de près : les images, la voix et la forme comptent. Associe un texte littéraire à une perspective différente, plutôt qu’à un document qui le répète."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "self",
+      "axis": "La mise en scène de soi",
+      "country": "Monde anglophone",
+      "title": "Mettre en scène son identité en ligne",
+      "question": "How does self-presentation online blur the line between self-expression and performance?",
+      "hint": "Choisis un contexte culturel et une source précise. Demande-toi qui contrôle l’image, à quel public elle s’adresse et ce qu’elle laisse dans l’ombre."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "self",
+      "axis": "L’initiation, l’apprentissage",
+      "country": "États-Unis / Australie",
+      "title": "Récits d’apprentissage et appartenance",
+      "question": "How do coming-of-age narratives challenge the idea that identity is fixed?",
+      "hint": "Ancre ta réflexion dans une œuvre intégrale étudiée au cycle terminal, puis relie-la à des voix littéraires contrastées et à un document non littéraire."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "journeys",
+      "axis": "Exploration et aventure",
+      "country": "Royaume-Uni / Australie",
+      "title": "Exploration : découverte ou possession ?",
+      "question": "Whose story is told when exploration is represented as discovery?",
+      "hint": "Confronte le langage des récits de voyage aux points de vue des peuples et territoires rencontrés. Contextualise l’époque et la perspective."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "journeys",
+      "axis": "Ancrage et héritage",
+      "country": "Irlande / Caraïbes / États-Unis",
+      "title": "Langue, mémoire et héritage",
+      "question": "How can inherited language shape a sense of belonging across generations?",
+      "hint": "Appuie-toi sur la forme littéraire et le contexte historique ; évite de réduire une région diverse à une seule voix et cherche un contrepoint dans ton corpus."
+    },
+    {
+      "niveau": "terminale",
+      "theme": "journeys",
+      "axis": "Migration et exil",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Migration et sens du « chez-soi »",
+      "question": "How do experiences of migration reshape the idea of home?",
+      "hint": "Fais dialoguer un témoignage individuel avec une représentation littéraire. Traite tes sources avec rigueur sans réduire des parcours complexes à des chiffres."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "lien-llce",
+      "titre": "Lien LLCE",
+      "texte": "Puis-je nommer une ou plusieurs thématiques officielles du programme (Première ou Terminale) auxquelles se rattache mon dossier\u00A0?"
+    },
+    {
+      "id": "sujet-precis",
+      "titre": "Sujet précis",
+      "texte": "Ai-je délimité mon sujet (aire culturelle, époque, genre ou corpus) pour qu’il soit traitable dans le temps imparti\u00A0?"
+    },
+    {
+      "id": "problematique",
+      "titre": "Problématique",
+      "texte": "Ma question met-elle en tension des points de vue et appelle-t-elle une réponse nuancée en anglais plutôt qu’un simple résumé\u00A0?"
+    },
+    {
+      "id": "corpus-6-8",
+      "titre": "Volume du corpus",
+      "texte": "Mon dossier contient-il bien entre 6 et 8 documents textuels et/ou iconographiques\u00A0?"
+    },
+    {
+      "id": "oeuvre-integrale",
+      "titre": "Œuvre intégrale",
+      "texte": "Ai-je inclus au moins une œuvre intégrale étudiée pendant le cycle terminal (représentée par un extrait ou une illustration)\u00A0?"
+    },
+    {
+      "id": "equilibre-textes",
+      "titre": "Équilibre des documents",
+      "texte": "Ai-je au moins deux textes littéraires (sans me limiter au roman), au moins un texte non littéraire et au plus deux œuvres d’art visuel\u00A0?"
+    },
+    {
+      "id": "mise-en-relation",
+      "titre": "Logique du corpus",
+      "texte": "Chaque document est-il utile au fil conducteur, et suis-je capable de les mettre en relation\u00A0?"
+    },
+    {
+      "id": "references",
+      "titre": "Sources traçables",
+      "texte": "Chaque document est-il précisément référencé (auteur, titre, œuvre ou média, date, contexte)\u00A0?"
+    },
+    {
+      "id": "faisabilite-orale",
+      "titre": "Faisabilité orale",
+      "texte": "Ai-je préparé un exposé de moins de 10 minutes en anglais et suis-je prêt(e) à défendre mon dossier lors de l’entretien\u00A0?"
+    }
+  ],
+  "premiereThemes": [
+    {
+      "id": "imaginaires",
+      "niveau": "premiere",
+      "number": "P1",
+      "title": "Imaginaires",
+      "subtitle": "Créer des mondes, donner forme à l’inconnu",
+      "color": "#71899b",
+      "description": "L’imaginaire explore des possibles : il libère la création, met en scène nos peurs ou imagine d’autres organisations du monde. Ces axes indicatifs ne sont pas limitatifs.",
+      "axes": [
+        "L’imagination créatrice et visionnaire",
+        "Imaginaires effrayants",
+        "Utopies et dystopies"
+      ]
+    },
+    {
+      "id": "rencontres",
+      "niveau": "premiere",
+      "number": "P2",
+      "title": "Rencontres",
+      "subtitle": "Se construire au contact de l’autre",
+      "color": "#b77954",
+      "description": "Les rencontres, recherchées ou subies, façonnent les identités et révèlent les liens, les tensions et les écarts entre individus et groupes.",
+      "axes": [
+        "L’amour et l’amitié",
+        "Relation entre l’individu et le groupe",
+        "La confrontation à la différence"
+      ]
+    }
+  ],
+  "wholeWorks": {
+    "premiere": {
+      "label": "Première",
+      "period": "Années scolaires 2025–2026 et 2026–2027",
+      "note": "Les œuvres intégrales sont choisies par les professeurs dans la liste limitative. Deux œuvres littéraires, à raison d’une par thématique, sont étudiées ; une œuvre filmique peut s’y ajouter.",
+      "sourceLabel": "BOENJS n° 25 du 19 juin 2025 · Annexe 2",
+      "source": "https://www.education.gouv.fr/bo/2025/Hebdo25/MENE2504606N",
+      "literary": [
+        {
+          "creator": "Bradbury Ray",
+          "title": "Fahrenheit 451",
+          "year": "1953"
+        },
+        {
+          "creator": "Golding William",
+          "title": "Lord of the Flies",
+          "year": "1954"
+        },
+        {
+          "creator": "Harper Lee",
+          "title": "To Kill a Mockingbird",
+          "year": "1960"
+        },
+        {
+          "creator": "Poe Edgar Allan",
+          "title": "The Fall of the House of Usher; The Tell-Tale Heart",
+          "year": "1839; 1843",
+          "note": "Les deux nouvelles comptent pour une œuvre."
+        },
+        {
+          "creator": "McCullers Carson",
+          "title": "The Heart is a Lonely Hunter",
+          "year": "1940"
+        },
+        {
+          "creator": "Wilde Oscar",
+          "title": "The Importance of Being Earnest",
+          "year": "1895"
+        }
+      ],
+      "film": [
+        {
+          "creator": "Kubrick Stanley",
+          "title": "2001: A Space Odyssey",
+          "year": "1968"
+        },
+        {
+          "creator": "Robbins Jerome & Wise Robert",
+          "title": "West Side Story",
+          "year": "1961"
+        },
+        {
+          "creator": "Spielberg Steven",
+          "title": "A.I. Artificial Intelligence",
+          "year": "2001"
+        }
+      ]
+    },
+    "terminale": {
+      "label": "Terminale",
+      "period": "Années scolaires 2026–2027 et 2027–2028",
+      "note": "Trois œuvres intégrales sont étudiées, choisies dans la liste limitative : deux œuvres littéraires et une œuvre filmique.",
+      "sourceLabel": "BOENJS n° 21 du 21 mai 2026 · Annexe 2",
+      "source": "https://eduscol.education.gouv.fr/sites/default/files/document/nsproglimitatifterminalellcerrs2026et2027annexe2-anglais-eduscolpdf-127244.pdf",
+      "literary": [
+        {
+          "creator": "Adichie C. N.",
+          "title": "Americanah",
+          "year": "2013"
+        },
+        {
+          "creator": "Atwood Margaret",
+          "title": "The Handmaid’s Tale",
+          "year": "1985"
+        },
+        {
+          "creator": "Austen Jane",
+          "title": "Pride and Prejudice",
+          "year": "1813"
+        },
+        {
+          "creator": "Auster Paul",
+          "title": "Moon Palace",
+          "year": "1989"
+        },
+        {
+          "creator": "Coetzee J. M.",
+          "title": "Boyhood: Scenes from Provincial Life",
+          "year": "1997"
+        },
+        {
+          "creator": "Pinter Harold",
+          "title": "The Caretaker",
+          "year": "1960"
+        },
+        {
+          "creator": "Roy Arundhati",
+          "title": "The God of Small Things",
+          "year": "1997"
+        },
+        {
+          "creator": "Tóibín Colm",
+          "title": "Brooklyn",
+          "year": "2009"
+        }
+      ],
+      "film": [
+        {
+          "creator": "Branagh Kenneth",
+          "title": "Much Ado About Nothing",
+          "year": "1993"
+        },
+        {
+          "creator": "Campion Jane",
+          "title": "The Piano",
+          "year": "1993"
+        },
+        {
+          "creator": "Lumet Sidney",
+          "title": "12 Angry Men",
+          "year": "1957"
+        },
+        {
+          "creator": "Scorsese Martin",
+          "title": "Killers of the Flower Moon",
+          "year": "2023"
+        }
+      ]
+    }
+  }
+}
