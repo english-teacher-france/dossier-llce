@@ -2,6 +2,7 @@
   "themes": [
     {
       "id": "arts",
+      "niveau": "terminale",
       "number": "01",
       "title": "Arts et débats d’idées",
       "subtitle": "Quand une œuvre prend position",
@@ -16,6 +17,7 @@
     },
     {
       "id": "self",
+      "niveau": "terminale",
       "number": "02",
       "title": "Expression et construction de soi",
       "subtitle": "Se dire, se transformer, se raconter",
@@ -30,6 +32,7 @@
     },
     {
       "id": "journeys",
+      "niveau": "terminale",
       "number": "03",
       "title": "Voyages, territoires, frontières",
       "subtitle": "Partir, habiter, appartenir",
@@ -45,76 +48,139 @@
   ],
   "ideas": [
     {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "L’imagination créatrice et visionnaire",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Quand la science-fiction anticipe nos choix",
+      "question": "How do speculative fictions question the promises and dangers of technological progress?",
+      "hint": "Appuie-toi sur une œuvre intégrale (comme Fahrenheit 451 ou A.I. Artificial Intelligence) et confronte-la à un article ou un essai contemporain sur l’innovation."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "Imaginaires effrayants",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Le gothique et les peurs d’une société",
+      "question": "In what ways does the gothic tradition reveal hidden anxieties about power, science or the mind?",
+      "hint": "Analyse comment le décor, l’atmosphère et la narration traduisent des angoisses collectives, en croisant une nouvelle (ex. Poe) et une œuvre visuelle."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "imaginaires",
+      "axis": "Utopies et dystopies",
+      "country": "Monde anglophone",
+      "title": "Dystopie : avertissement ou miroir du présent ?",
+      "question": "To what extent do dystopian worlds serve as a critique of the society in which they were created?",
+      "hint": "Relie un extrait de roman ou de film dystopique à un document non littéraire (discours, article de presse) pour montrer ce que la fiction dénonce."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "L’amour et l’amitié",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Alliances improbables et barrières sociales",
+      "question": "How can friendship or love challenge social barriers and prejudices?",
+      "hint": "Étudie les dialogues et les non-dits dans une œuvre littéraire ou filmique (ex. West Side Story), puis apporte un éclairage historique ou sociologique."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "Relation entre l’individu et le groupe",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Résister à la pression du groupe",
+      "question": "What happens when an individual’s moral conscience clashes with the rules of the community?",
+      "hint": "Croise un texte littéraire (ex. Lord of the Flies ou To Kill a Mockingbird) avec un discours ou un article sur l’engagement individuel."
+    },
+    {
+      "niveau": "premiere",
+      "theme": "rencontres",
+      "axis": "La confrontation à la différence",
+      "country": "États-Unis / Irlande",
+      "title": "L’étranger, entre fascination et rejet",
+      "question": "How do encounters with otherness reshape both the outsider and the host community?",
+      "hint": "Compare deux points de vue contrastés : celui de la personne perçue comme différente et celui du groupe qui l’accueille ou l’exclut."
+    },
+    {
+      "niveau": "terminale",
       "theme": "arts",
       "axis": "Art et contestation",
-      "country": "United States / United Kingdom",
-      "title": "Protest art & public space",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Art engagé et espace public",
       "question": "How can protest art turn public space into a site of political debate?",
-      "hint": "Compare the artwork’s visual choices with the context of its display and the reactions it provokes. Track down a specific artist, work and location."
+      "hint": "Compare les choix visuels de l’œuvre avec son contexte d’exposition et les réactions qu’elle suscite. Choisis un artiste, une œuvre et un lieu précis."
     },
     {
+      "niveau": "terminale",
       "theme": "arts",
       "axis": "L’art qui fait débat",
-      "country": "Anglophone world",
-      "title": "Censorship, memory & the museum",
+      "country": "Monde anglophone",
+      "title": "Censure, mémoire et musée",
       "question": "When does removing or relocating a controversial artwork become an act of censorship—or a necessary new reading?",
-      "hint": "Set opposing arguments beside one another. Define one institution, artwork and controversy; distinguish the artist’s intent from later interpretations."
+      "hint": "Mets en regard des arguments opposés. Définis une institution, une œuvre et une controverse précise ; distingue l’intention de l’artiste des lectures ultérieures."
     },
     {
+      "niveau": "terminale",
       "theme": "arts",
       "axis": "L’art du débat",
-      "country": "United Kingdom / United States",
-      "title": "Satire and political speech",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Satire et discours politique",
       "question": "How does political satire shape public debate, and where might its limits lie?",
-      "hint": "Put a satirical work into conversation with a response, commentary or relevant speech. Consider audience, tone and freedom of expression."
+      "hint": "Fais dialoguer une œuvre satirique avec une réaction, un commentaire ou un discours politique. Interroge le public visé, le ton et la liberté d’expression."
     },
     {
+      "niveau": "terminale",
       "theme": "self",
       "axis": "L’expression des émotions",
-      "country": "United Kingdom / United States",
-      "title": "Making private feelings public",
+      "country": "Royaume-Uni / États-Unis",
+      "title": "Rendre l’intime public",
       "question": "How do writers turn private emotion into a voice that speaks to a wider community?",
-      "hint": "Read closely: imagery, voice and form matter. Pair a literary text with a different perspective, not another document that simply repeats it."
+      "hint": "Lis de près : les images, la voix et la forme comptent. Associe un texte littéraire à une perspective différente, plutôt qu’à un document qui le répète."
     },
     {
+      "niveau": "terminale",
       "theme": "self",
       "axis": "La mise en scène de soi",
-      "country": "Anglophone world",
-      "title": "Performing identity online",
+      "country": "Monde anglophone",
+      "title": "Mettre en scène son identité en ligne",
       "question": "How does self-presentation online blur the line between self-expression and performance?",
-      "hint": "Choose a specific cultural context and source. Consider who controls the image, which audience it addresses and what it leaves out."
+      "hint": "Choisis un contexte culturel et une source précise. Demande-toi qui contrôle l’image, à quel public elle s’adresse et ce qu’elle laisse dans l’ombre."
     },
     {
+      "niveau": "terminale",
       "theme": "self",
       "axis": "L’initiation, l’apprentissage",
-      "country": "United States / Australia",
-      "title": "Coming of age & belonging",
+      "country": "États-Unis / Australie",
+      "title": "Récits d’apprentissage et appartenance",
       "question": "How do coming-of-age narratives challenge the idea that identity is fixed?",
-      "hint": "Anchor the inquiry in an integral work studied in the terminal cycle, then connect it to contrasting literary voices and one non-literary perspective."
+      "hint": "Ancre ta réflexion dans une œuvre intégrale étudiée au cycle terminal, puis relie-la à des voix littéraires contrastées et à un document non littéraire."
     },
     {
+      "niveau": "terminale",
       "theme": "journeys",
       "axis": "Exploration et aventure",
-      "country": "United Kingdom / Australia",
-      "title": "Exploration: discovery or possession?",
+      "country": "Royaume-Uni / Australie",
+      "title": "Exploration : découverte ou possession ?",
       "question": "Whose story is told when exploration is represented as discovery?",
-      "hint": "Read the language of travel narratives against perspectives from the people and places encountered. Contextualise period and point of view."
+      "hint": "Confronte le langage des récits de voyage aux points de vue des peuples et territoires rencontrés. Contextualise l’époque et la perspective."
     },
     {
+      "niveau": "terminale",
       "theme": "journeys",
       "axis": "Ancrage et héritage",
-      "country": "Ireland / Caribbean / United States",
-      "title": "Language, memory & inheritance",
+      "country": "Irlande / Caraïbes / États-Unis",
+      "title": "Langue, mémoire et héritage",
       "question": "How can inherited language shape a sense of belonging across generations?",
-      "hint": "Use literary form and historical context; avoid treating a diverse region as one voice. Look for a counterpoint within the corpus."
+      "hint": "Appuie-toi sur la forme littéraire et le contexte historique ; évite de réduire une région diverse à une seule voix et cherche un contrepoint dans ton corpus."
     },
     {
+      "niveau": "terminale",
       "theme": "journeys",
       "axis": "Migration et exil",
-      "country": "United States / United Kingdom",
-      "title": "Migration & the meaning of home",
+      "country": "États-Unis / Royaume-Uni",
+      "title": "Migration et sens du « chez-soi »",
       "question": "How do experiences of migration reshape the idea of home?",
-      "hint": "Bring individual testimony into dialogue with literary representation. Treat sources ethically and avoid reducing complex lives to statistics."
+      "hint": "Fais dialoguer un témoignage individuel avec une représentation littéraire. Traite tes sources avec rigueur sans réduire des parcours complexes à des chiffres."
     }
   ],
   "checklist": [
@@ -130,6 +196,7 @@
   "premiereThemes": [
     {
       "id": "imaginaires",
+      "niveau": "premiere",
       "number": "P1",
       "title": "Imaginaires",
       "subtitle": "Créer des mondes, donner forme à l’inconnu",
@@ -143,6 +210,7 @@
     },
     {
       "id": "rencontres",
+      "niveau": "premiere",
       "number": "P2",
       "title": "Rencontres",
       "subtitle": "Se construire au contact de l’autre",
