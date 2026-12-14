@@ -1,0 +1,28 @@
+{
+  "themes": [
+    {"id":"arts","number":"01","title":"Arts et débats d’idées","subtitle":"Quand une œuvre prend position","color":"#c56d4f","description":"L’art peut contester un ordre établi, susciter la controverse ou ouvrir un espace de débat. Observe comment la forme artistique porte une idée.","axes":["Art et contestation","L’art qui fait débat","L’art du débat"],"question":"Who gets to decide whether an artwork is provocative?"},
+    {"id":"self","number":"02","title":"Expression et construction de soi","subtitle":"Se dire, se transformer, se raconter","color":"#d3a84f","description":"L’expression révèle autant qu’elle façonne l’identité. Récits, voix et images mettent en scène émotions, appartenances et apprentissages.","axes":["L’expression des émotions","La mise en scène de soi","L’initiation, l’apprentissage"],"question":"How do stories of growing up challenge fixed ideas of identity?"},
+    {"id":"journeys","number":"03","title":"Voyages, territoires, frontières","subtitle":"Partir, habiter, appartenir","color":"#668979","description":"Déplacement et frontière interrogent l’exploration, l’héritage et l’exil. Croise les expériences individuelles et les histoires des territoires.","axes":["Exploration et aventure","Ancrage et héritage","Migration et exil"],"question":"How does migration reshape the meaning of home?"}
+  ],
+  "ideas": [
+    {"theme":"arts","axis":"Art et contestation","country":"United States / United Kingdom","title":"Protest art & public space","question":"How can protest art turn public space into a site of political debate?","hint":"Compare the artwork’s visual choices with the context of its display and the reactions it provokes. Track down a specific artist, work and location."},
+    {"theme":"arts","axis":"L’art qui fait débat","country":"Anglophone world","title":"Censorship, memory & the museum","question":"When does removing or relocating a controversial artwork become an act of censorship—or a necessary new reading?","hint":"Set opposing arguments beside one another. Define one institution, artwork and controversy; distinguish the artist’s intent from later interpretations."},
+    {"theme":"arts","axis":"L’art du débat","country":"United Kingdom / United States","title":"Satire and political speech","question":"How does political satire shape public debate, and where might its limits lie?","hint":"Put a satirical work into conversation with a response, commentary or relevant speech. Consider audience, tone and freedom of expression."},
+    {"theme":"self","axis":"L’expression des émotions","country":"United Kingdom / United States","title":"Making private feelings public","question":"How do writers turn private emotion into a voice that speaks to a wider community?","hint":"Read closely: imagery, voice and form matter. Pair a literary text with a different perspective, not another document that simply repeats it."},
+    {"theme":"self","axis":"La mise en scène de soi","country":"Anglophone world","title":"Performing identity online","question":"How does self-presentation online blur the line between self-expression and performance?","hint":"Choose a specific cultural context and source. Consider who controls the image, which audience it addresses and what it leaves out."},
+    {"theme":"self","axis":"L’initiation, l’apprentissage","country":"United States / Australia","title":"Coming of age & belonging","question":"How do coming-of-age narratives challenge the idea that identity is fixed?","hint":"Anchor the inquiry in an integral work studied in the terminal cycle, then connect it to contrasting literary voices and one non-literary perspective."},
+    {"theme":"journeys","axis":"Exploration et aventure","country":"United Kingdom / Australia","title":"Exploration: discovery or possession?","question":"Whose story is told when exploration is represented as discovery?","hint":"Read the language of travel narratives against perspectives from the people and places encountered. Contextualise period and point of view."},
+    {"theme":"journeys","axis":"Ancrage et héritage","country":"Ireland / Caribbean / United States","title":"Language, memory & inheritance","question":"How can inherited language shape a sense of belonging across generations?","hint":"Use literary form and historical context; avoid treating a diverse region as one voice. Look for a counterpoint within the corpus."},
+    {"theme":"journeys","axis":"Migration et exil","country":"United States / United Kingdom","title":"Migration & the meaning of home","question":"How do experiences of migration reshape the idea of home?","hint":"Bring individual testimony into dialogue with literary representation. Treat sources ethically and avoid reducing complex lives to statistics."}
+  ],
+  "checklist": [
+    "Ma problématique est liée à une ou plusieurs thématiques du programme Terminale.",
+    "Mon dossier contient entre 6 et 8 documents textuels et/ou iconographiques.",
+    "J’ai inclus une œuvre intégrale étudiée au cycle terminal (extrait ou illustration).",
+    "J’ai au moins deux textes littéraires, sans me limiter au roman.",
+    "J’ai au moins un texte non littéraire et pas plus de deux œuvres d’art visuel.",
+    "Chaque document est référencé, contextualisé et utile au fil conducteur.",
+    "Je peux expliquer la logique du corpus et mettre les documents en relation.",
+    "J’ai répété un exposé de moins de 10 minutes et pratiqué l’interaction en anglais."
+  ]
+}
