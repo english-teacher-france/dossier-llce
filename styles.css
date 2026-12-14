@@ -294,6 +294,10 @@ body {
 }
 
 /* Filters */
+.level-filter {
+  margin-bottom: 14px;
+}
+
 .filters {
   display: flex;
   flex-wrap: wrap;
@@ -512,40 +516,6 @@ body {
   margin: 16px 0 0;
   font-size: 0.88rem;
   color: var(--muted);
-}
-
-/* Rubric table */
-.table-wrap {
-  overflow-x: auto;
-  margin-top: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-}
-
-.rubric-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.92rem;
-}
-
-.rubric-table th,
-.rubric-table td {
-  padding: 12px 14px;
-  text-align: left;
-  border-bottom: 1px solid var(--border);
-  vertical-align: top;
-}
-
-.rubric-table th {
-  background: var(--surface-alt);
-  font-weight: 700;
-  color: var(--text);
-}
-
-.rubric-table tr:last-child td {
-  border-bottom: none;
 }
 
 /* Checklist */
