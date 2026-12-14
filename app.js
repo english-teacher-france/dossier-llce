@@ -10,6 +10,8 @@ async function init() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
     renderThemes();
+    renderPremiereThemes();
+    renderWholeWorks();
     renderFilters();
     renderIdeas();
     renderChecklist();
@@ -35,6 +37,15 @@ function bindMenu() {
 function renderThemes() {
   const root = document.getElementById('theme-overview');
   root.innerHTML = data.themes.map(theme => `<article class="theme-card" style="--theme:${theme.color}"><div class="theme-card-top"><span>${theme.number} / THÉMATIQUE</span><span class="theme-sigil">✳</span></div><h3>${escapeHTML(theme.title)}</h3><p class="theme-subtitle">${escapeHTML(theme.subtitle)}</p><p class="theme-desc">${escapeHTML(theme.description)}</p><div class="axis-list">${theme.axes.map((axis,i)=>`<span><b>0${i+1}</b>${escapeHTML(axis)}</span>`).join('')}</div><blockquote>${escapeHTML(theme.question)}</blockquote></article>`).join('');
+}
+
+function renderPremiereThemes() {
+  const root = document.getElementById('premiere-theme-grid');
+  root.innerHTML = data.premiereThemes.map(theme => `<article class="theme-card" style="--theme:${theme.color}"><div class="theme-card-top"><span>${escapeHTML(theme.number)} / PREMIÈRE</span><span class="theme-sigil">✳</span></div><h3>${escapeHTML(theme.title)}</h3><p class="theme-subtitle">${escapeHTML(theme.subtitle)}</p><p class="theme-desc">${escapeHTML(theme.description)}</p><div class="axis-list">${theme.axes.map((axis,i)=>`<span><b>0${i+1}</b>${escapeHTML(axis)}</span>`).join('')}</div></article>`).join('');
+}
+function renderWholeWorks() {
+  const root = document.getElementById('whole-works');
+  root.innerHTML = Object.values(data.wholeWorks).map(level => `<section class="works-level"><div class="works-level-heading"><div><p class="eyebrow">PROGRAMME LIMITATIF · ${escapeHTML(level.period)}</p><h3>${escapeHTML(level.label)}</h3></div><p>${escapeHTML(level.note)}</p></div><div class="works-columns">${[['literary','Œuvres littéraires'],['film','Œuvres filmiques']].map(([key,label])=>`<article class="works-type"><h4>${label}</h4><ol>${level[key].map(work=>`<li><span class="work-creator">${escapeHTML(work.creator)}</span>, <em>${escapeHTML(work.title)}</em> <span class="work-year">(${escapeHTML(work.year)})</span>${work.note?`<small>${escapeHTML(work.note)}</small>`:''}</li>`).join('')}</ol></article>`).join('')}</div><p class="works-source">Source officielle : <a href="${escapeHTML(level.source)}" target="_blank" rel="noopener">${escapeHTML(level.sourceLabel)} ↗</a></p></section>`).join('');
 }
 function renderFilters() {
   const root = document.getElementById('theme-tabs');
