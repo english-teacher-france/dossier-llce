@@ -53,17 +53,24 @@
       <div class="container">
         <h2>Les thématiques du programme</h2>
         <p class="section-lead">
-          En Terminale, trois thématiques sont obligatoires. Le fil conducteur de ton dossier personnel peut s’appuyer sur une ou plusieurs d’entre elles.
+          Le cycle terminal s’appuie sur des thématiques obligatoires en Première puis en Terminale.
         </p>
-        <div id="theme-overview" class="grid-3">
-          <p class="loading">Chargement des thématiques...</p>
-        </div>
 
-        <h3 class="subsection-title">Repères de Première</h3>
+        <h3 class="subsection-title">Première</h3>
         <p class="section-lead">
           Deux thématiques obligatoires et six axes indicatifs pour construire ta culture littéraire et artistique dès la Première.
         </p>
-        <div id="premiere-theme-grid" class="grid-2"></div>
+        <div id="premiere-theme-grid" class="grid-2">
+          <p class="loading">Chargement des thématiques de Première...</p>
+        </div>
+
+        <h3 class="subsection-title">Terminale</h3>
+        <p class="section-lead">
+          En Terminale, trois thématiques sont obligatoires. Le fil conducteur de ton dossier personnel peut s’appuyer sur une ou plusieurs d’entre elles.
+        </p>
+        <div id="theme-overview" class="grid-3">
+          <p class="loading">Chargement des thématiques de Terminale...</p>
+        </div>
       </div>
     </section>
 
@@ -85,8 +92,16 @@
       <div class="container">
         <h2>Explorer les pistes de sujets</h2>
         <p class="section-lead">
-          Filtre par thématique ou cherche un mot-clé (pays, thème, notion) pour trouver une amorce adaptée à ton dossier.
+          Filtre par niveau (Première ou Terminale), par thématique ou cherche un mot-clé (pays, thème, notion) pour trouver une amorce adaptée à ton dossier.
         </p>
+
+        <div class="level-filter">
+          <div id="level-tabs" class="tabs" role="tablist" aria-label="Filtrer par niveau">
+            <button class="tab active" data-level="all" role="tab" aria-selected="true">Tous les niveaux</button>
+            <button class="tab" data-level="premiere" role="tab" aria-selected="false">Première</button>
+            <button class="tab" data-level="terminale" role="tab" aria-selected="false">Terminale</button>
+          </div>
+        </div>
 
         <div class="filters">
           <div id="theme-tabs" class="tabs" role="tablist" aria-label="Filtrer par thématique">
@@ -94,7 +109,7 @@
           </div>
           <div class="search-wrap">
             <label for="search-input" class="sr-only">Rechercher une piste, un pays ou un mot-clé</label>
-            <input id="search-input" type="search" placeholder="Rechercher (ex : identity, migration, satire)..." />
+            <input id="search-input" type="search" placeholder="Rechercher (ex : dystopie, migration, satire)..." />
           </div>
         </div>
 
