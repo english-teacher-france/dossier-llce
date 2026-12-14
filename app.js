@@ -1,5 +1,5 @@
 const DATA_URL = "data/guide.json";
-const STORAGE_KEY = "llce_terminal_dossier_checklist_v1";
+const STORAGE_KEY = "llce_terminal_dossier_checklist_v2";
 
 let appData = null;
 let activeLevel = "all";
@@ -204,9 +204,9 @@ function renderIdeas() {
 
 function getSavedChecklist() {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
   } catch {
-    return [];
+    return {};
   }
 }
 
@@ -219,12 +219,15 @@ function renderChecklist() {
   const saved = getSavedChecklist();
 
   container.innerHTML = appData.checklist
-    .map((item, index) => {
-      const checked = saved.includes(index);
+    .map((item) => {
+      const checked = Boolean(saved[item.id]);
       return `
-        <label class="check-item ${checked ? "done" : ""}" for="chk-${index}">
-          <input id="chk-${index}" type="checkbox" data-index="${index}" ${checked ? "checked" : ""} />
-          <span>${escapeHtml(item)}</span>
+        <label class="check-item ${checked ? "done" : ""}" for="chk-${item.id}">
+          <input id="chk-${item.id}" type="checkbox" data-id="${item.id}" ${checked ? "checked" : ""} />
+          <div>
+            <strong>${escapeHtml(item.titre)}</strong>
+            <span>${escapeHtml(item.texte)}</span>
+          </div>
         </label>
       `;
     })
@@ -236,7 +239,8 @@ function renderChecklist() {
 function updateChecklistCount() {
   const total = appData.checklist.length;
   const saved = getSavedChecklist();
-  document.getElementById("checklist-count").textContent = `${saved.length} / ${total}`;
+  const done = appData.checklist.filter((item) => saved[item.id]).length;
+  document.getElementById("checklist-count").textContent = `${done} / ${total}`;
 }
 
 function bindEvents() {
@@ -280,15 +284,9 @@ function bindEvents() {
   document.getElementById("checklist-container").addEventListener("change", (e) => {
     const input = e.target;
     if (input.type !== "checkbox") return;
-
-    const index = Number(input.dataset.index);
-    const saved = new Set(getSavedChecklist());
-    if (input.checked) {
-      saved.add(index);
-    } else {
-      saved.delete(index);
-    }
-    saveChecklist(Array.from(saved));
+    const saved = getSavedChecklist();
+    saved[input.dataset.id] = input.checked;
+    saveChecklist(saved);
     input.closest(".check-item").classList.toggle("done", input.checked);
     updateChecklistCount();
   });

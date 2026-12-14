@@ -184,14 +184,51 @@
     }
   ],
   "checklist": [
-    "Ma problématique est liée à une ou plusieurs thématiques du programme Terminale.",
-    "Mon dossier contient entre 6 et 8 documents textuels et/ou iconographiques.",
-    "J’ai inclus une œuvre intégrale étudiée au cycle terminal (extrait ou illustration).",
-    "J’ai au moins deux textes littéraires, sans me limiter au roman.",
-    "J’ai au moins un texte non littéraire et pas plus de deux œuvres d’art visuel.",
-    "Chaque document est référencé, contextualisé et utile au fil conducteur.",
-    "Je peux expliquer la logique du corpus et mettre les documents en relation.",
-    "J’ai répété un exposé de moins de 10 minutes et pratiqué l’interaction en anglais."
+    {
+      "id": "lien-llce",
+      "titre": "Lien LLCE",
+      "texte": "Puis-je nommer une ou plusieurs thématiques officielles du programme (Première ou Terminale) auxquelles se rattache mon dossier\u00A0?"
+    },
+    {
+      "id": "sujet-precis",
+      "titre": "Sujet précis",
+      "texte": "Ai-je délimité mon sujet (aire culturelle, époque, genre ou corpus) pour qu’il soit traitable dans le temps imparti\u00A0?"
+    },
+    {
+      "id": "problematique",
+      "titre": "Problématique",
+      "texte": "Ma question met-elle en tension des points de vue et appelle-t-elle une réponse nuancée en anglais plutôt qu’un simple résumé\u00A0?"
+    },
+    {
+      "id": "corpus-6-8",
+      "titre": "Volume du corpus",
+      "texte": "Mon dossier contient-il bien entre 6 et 8 documents textuels et/ou iconographiques\u00A0?"
+    },
+    {
+      "id": "oeuvre-integrale",
+      "titre": "Œuvre intégrale",
+      "texte": "Ai-je inclus au moins une œuvre intégrale étudiée pendant le cycle terminal (représentée par un extrait ou une illustration)\u00A0?"
+    },
+    {
+      "id": "equilibre-textes",
+      "titre": "Équilibre des documents",
+      "texte": "Ai-je au moins deux textes littéraires (sans me limiter au roman), au moins un texte non littéraire et au plus deux œuvres d’art visuel\u00A0?"
+    },
+    {
+      "id": "mise-en-relation",
+      "titre": "Logique du corpus",
+      "texte": "Chaque document est-il utile au fil conducteur, et suis-je capable de les mettre en relation\u00A0?"
+    },
+    {
+      "id": "references",
+      "titre": "Sources traçables",
+      "texte": "Chaque document est-il précisément référencé (auteur, titre, œuvre ou média, date, contexte)\u00A0?"
+    },
+    {
+      "id": "faisabilite-orale",
+      "titre": "Faisabilité orale",
+      "texte": "Ai-je préparé un exposé de moins de 10 minutes en anglais et suis-je prêt(e) à défendre mon dossier lors de l’entretien\u00A0?"
+    }
   ],
   "premiereThemes": [
     {
