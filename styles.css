@@ -274,25 +274,6 @@ body {
   border-radius: 8px;
 }
 
-/* Axis list inside theme cards */
-.axis-list {
-  margin: 12px 0 0;
-  padding: 12px 0 0;
-  border-top: 1px solid var(--border);
-  list-style: none;
-}
-
-.axis-list li {
-  font-size: 0.92rem;
-  color: var(--text);
-  padding: 4px 0;
-}
-
-.axis-list li strong {
-  color: var(--primary-dark);
-  margin-right: 6px;
-}
-
 /* Filters */
 .level-filter {
   margin-bottom: 14px;
@@ -340,7 +321,25 @@ body {
   background: var(--surface);
 }
 
-/* Sujets */
+/* Thématiques & Sujets */
+.theme-block {
+  margin-bottom: 32px;
+}
+
+.theme-header {
+  margin-bottom: 16px;
+}
+
+.theme-header h3 {
+  font-size: 1.35rem;
+  margin: 0 0 6px;
+}
+
+.theme-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
 .sujets-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -443,14 +442,60 @@ body {
   font-weight: 600;
 }
 
-/* Whole works */
-.works-level {
+/* Whole works accordion */
+.works-accordion {
   background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.works-accordion-summary {
+  padding: 16px 20px;
+  font-weight: 600;
+  color: var(--primary-dark);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.works-accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.works-accordion-summary::after {
+  content: "+";
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.works-accordion[open] .works-accordion-summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.works-accordion[open] .works-accordion-summary::after {
+  content: "−";
+}
+
+.works-accordion-content {
+  padding: 20px;
+}
+
+.works-level {
+  background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 22px;
   margin-bottom: 18px;
-  box-shadow: var(--shadow);
+}
+
+.works-level:last-child {
+  margin-bottom: 0;
 }
 
 .works-level-header {

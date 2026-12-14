@@ -16,8 +16,6 @@ async function init() {
     }
     appData = await response.json();
 
-    renderPremiereThemes();
-    renderThemes();
     renderWholeWorks();
     renderThemeTabs();
     renderIdeas();
@@ -74,46 +72,6 @@ function formatLevelLabel(niveau) {
 
 function getAllThemes() {
   return [...(appData.premiereThemes || []), ...(appData.themes || [])];
-}
-
-function renderThemes() {
-  const root = document.getElementById("theme-overview");
-  root.innerHTML = appData.themes
-    .map(
-      (theme) => `
-      <article class="card">
-        <div class="card-num">${escapeHtml(theme.number)}</div>
-        <h3>${escapeHtml(theme.title)}</h3>
-        <p>${escapeHtml(theme.description)}</p>
-        <ul class="axis-list">
-          ${theme.axes
-            .map((axis, i) => `<li><strong>0${i + 1}</strong>${escapeHtml(axis)}</li>`)
-            .join("")}
-        </ul>
-      </article>
-    `
-    )
-    .join("");
-}
-
-function renderPremiereThemes() {
-  const root = document.getElementById("premiere-theme-grid");
-  root.innerHTML = appData.premiereThemes
-    .map(
-      (theme) => `
-      <article class="card">
-        <div class="card-num">${escapeHtml(theme.number)}</div>
-        <h3>${escapeHtml(theme.title)}</h3>
-        <p>${escapeHtml(theme.description)}</p>
-        <ul class="axis-list">
-          ${theme.axes
-            .map((axis, i) => `<li><strong>0${i + 1}</strong>${escapeHtml(axis)}</li>`)
-            .join("")}
-        </ul>
-      </article>
-    `
-    )
-    .join("");
 }
 
 function renderWholeWorks() {
@@ -188,39 +146,60 @@ function renderIdeas() {
   const query = searchQuery.trim().toLowerCase();
   const allThemes = getAllThemes();
 
-  const filtered = appData.ideas.filter((item) => {
-    const levelOk = activeLevel === "all" || item.niveau === activeLevel;
-    const themeOk = activeTheme === "all" || item.theme === activeTheme;
-    if (!levelOk || !themeOk) return false;
-    if (!query) return true;
-    const theme = allThemes.find((t) => t.id === item.theme);
-    const haystack = `${formatLevelLabel(item.niveau)} ${theme ? theme.title : ""} ${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint}`.toLowerCase();
-    return haystack.includes(query);
+  const visibleThemes = allThemes.filter((theme) => {
+    const levelOk = activeLevel === "all" || theme.niveau === activeLevel;
+    const themeOk = activeTheme === "all" || theme.id === activeTheme;
+    return levelOk && themeOk;
   });
 
-  if (!filtered.length) {
+  const blocksHtml = visibleThemes
+    .map((theme) => {
+      const ideasForTheme = appData.ideas.filter((item) => {
+        if (item.theme !== theme.id) return false;
+        if (!query) return true;
+        const haystack = `${formatLevelLabel(item.niveau)} ${theme.title} ${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint}`.toLowerCase();
+        return haystack.includes(query);
+      });
+
+      if (!ideasForTheme.length) return "";
+
+      const levelLabel = formatLevelLabel(theme.niveau);
+
+      return `
+        <div class="theme-block">
+          <div class="theme-header">
+            <h3>${escapeHtml(levelLabel)} — ${escapeHtml(theme.title)}</h3>
+            <p>${escapeHtml(theme.description)}</p>
+          </div>
+          <div class="sujets-grid">
+            ${ideasForTheme
+              .map(
+                (idea) => `
+              <article class="sujet-card">
+                <div class="sujet-meta">
+                  <span class="badge badge-country">${escapeHtml(idea.axis)}</span>
+                  <span class="badge badge-theme">${escapeHtml(idea.country)}</span>
+                </div>
+                <h4 class="sujet-title">${escapeHtml(idea.title)}</h4>
+                <p class="sujet-question">«\u00A0${escapeHtml(idea.question)}\u00A0»</p>
+                <p class="sujet-conseil">${escapeHtml(idea.hint)}</p>
+              </article>
+            `
+              )
+              .join("")}
+          </div>
+        </div>
+      `;
+    })
+    .filter(Boolean)
+    .join("");
+
+  if (!blocksHtml) {
     container.innerHTML = `<p>Aucune piste ne correspond à «\u00A0${escapeHtml(searchQuery)}\u00A0». Essaie un autre mot-clé ou réinitialise le filtre.</p>`;
     return;
   }
 
-  container.innerHTML = filtered
-    .map((idea) => {
-      const theme = allThemes.find((t) => t.id === idea.theme);
-      const levelLabel = formatLevelLabel(idea.niveau);
-      return `
-        <article class="sujet-card">
-          <div class="sujet-meta">
-            <span class="badge badge-country">${escapeHtml(levelLabel)}</span>
-            <span class="badge badge-theme">${escapeHtml(theme ? theme.title : "")} • ${escapeHtml(idea.axis)}</span>
-            <span class="badge badge-theme">${escapeHtml(idea.country)}</span>
-          </div>
-          <h3 class="sujet-title">${escapeHtml(idea.title)}</h3>
-          <p class="sujet-question">«\u00A0${escapeHtml(idea.question)}\u00A0»</p>
-          <p class="sujet-conseil">${escapeHtml(idea.hint)}</p>
-        </article>
-      `;
-    })
-    .join("");
+  container.innerHTML = blocksHtml;
 }
 
 function getSavedChecklist() {
