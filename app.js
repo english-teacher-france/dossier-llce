@@ -2,6 +2,7 @@ const DATA_URL = "data/guide.json";
 const STORAGE_KEY = "llce_terminal_dossier_checklist_v1";
 
 let appData = null;
+let activeLevel = "all";
 let activeTheme = "all";
 let searchQuery = "";
 
@@ -15,8 +16,8 @@ async function init() {
     }
     appData = await response.json();
 
-    renderThemes();
     renderPremiereThemes();
+    renderThemes();
     renderWholeWorks();
     renderThemeTabs();
     renderIdeas();
@@ -65,6 +66,14 @@ function initScrollSpy() {
   );
 
   sections.forEach((section) => observer.observe(section));
+}
+
+function formatLevelLabel(niveau) {
+  return niveau === "premiere" ? "Première" : "Terminale";
+}
+
+function getAllThemes() {
+  return [...(appData.premiereThemes || []), ...(appData.themes || [])];
 }
 
 function renderThemes() {
@@ -158,13 +167,18 @@ function renderThemeTabs() {
   tabsContainer.innerHTML =
     '<button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>';
 
-  appData.themes.forEach((theme) => {
+  const themesForLevel = getAllThemes().filter(
+    (t) => activeLevel === "all" || t.niveau === activeLevel
+  );
+
+  themesForLevel.forEach((theme) => {
     const btn = document.createElement("button");
     btn.className = "tab";
     btn.dataset.theme = theme.id;
     btn.setAttribute("role", "tab");
     btn.setAttribute("aria-selected", "false");
-    btn.textContent = theme.title;
+    const levelLabel = formatLevelLabel(theme.niveau);
+    btn.textContent = `${levelLabel} • ${theme.title}`;
     tabsContainer.appendChild(btn);
   });
 }
@@ -172,12 +186,15 @@ function renderThemeTabs() {
 function renderIdeas() {
   const container = document.getElementById("ideas-list");
   const query = searchQuery.trim().toLowerCase();
+  const allThemes = getAllThemes();
 
   const filtered = appData.ideas.filter((item) => {
+    const levelOk = activeLevel === "all" || item.niveau === activeLevel;
     const themeOk = activeTheme === "all" || item.theme === activeTheme;
-    if (!themeOk) return false;
+    if (!levelOk || !themeOk) return false;
     if (!query) return true;
-    const haystack = `${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint}`.toLowerCase();
+    const theme = allThemes.find((t) => t.id === item.theme);
+    const haystack = `${formatLevelLabel(item.niveau)} ${theme ? theme.title : ""} ${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint}`.toLowerCase();
     return haystack.includes(query);
   });
 
@@ -188,12 +205,14 @@ function renderIdeas() {
 
   container.innerHTML = filtered
     .map((idea) => {
-      const theme = appData.themes.find((t) => t.id === idea.theme);
+      const theme = allThemes.find((t) => t.id === idea.theme);
+      const levelLabel = formatLevelLabel(idea.niveau);
       return `
         <article class="sujet-card">
           <div class="sujet-meta">
-            <span class="badge badge-country">${escapeHtml(idea.country)}</span>
+            <span class="badge badge-country">${escapeHtml(levelLabel)}</span>
             <span class="badge badge-theme">${escapeHtml(theme ? theme.title : "")} • ${escapeHtml(idea.axis)}</span>
+            <span class="badge badge-theme">${escapeHtml(idea.country)}</span>
           </div>
           <h3 class="sujet-title">${escapeHtml(idea.title)}</h3>
           <p class="sujet-question">«\u00A0${escapeHtml(idea.question)}\u00A0»</p>
@@ -242,6 +261,23 @@ function updateChecklistCount() {
 }
 
 function bindEvents() {
+  document.getElementById("level-tabs").addEventListener("click", (e) => {
+    const btn = e.target.closest(".tab");
+    if (!btn) return;
+
+    document.querySelectorAll("#level-tabs .tab").forEach((t) => {
+      t.classList.remove("active");
+      t.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    activeLevel = btn.dataset.level;
+    activeTheme = "all";
+    renderThemeTabs();
+    renderIdeas();
+  });
+
   document.getElementById("theme-tabs").addEventListener("click", (e) => {
     const btn = e.target.closest(".tab");
     if (!btn) return;
