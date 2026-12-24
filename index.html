@@ -6,10 +6,17 @@
   <meta name="description" content="Guide pratique du dossier personnel en LLCER anglais (Première & Terminale) : trois critères, œuvres intégrales, pistes de sujets, problématique, composition du dossier et checklist." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
-  <meta property="og:title" content="Mon Dossier LLCE — Guide Première & Terminale" />
+  <meta property="og:title" content="Dossier LLCE — Guide Première &amp; Terminale" />
+  <meta property="og:url" content="https://fred-kite.github.io/dossier-llce/" />
+  <!-- Image sociale provisoire : favicon du dépôt, à remplacer par un visuel dédié si souhaité. -->
+  <meta property="og:image" content="https://fred-kite.github.io/dossier-llce/favicon.svg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Dossier LLCE — Guide Première &amp; Terminale" />
+  <meta name="twitter:description" content="Trouver une problématique, relier ses documents au programme et préparer son dossier personnel en LLCER anglais." />
+  <meta name="twitter:image" content="https://fred-kite.github.io/dossier-llce/favicon.svg" />
   <meta property="og:description" content="Trouver une problématique, relier ses documents au programme et préparer son dossier personnel en LLCER anglais." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <title>Mon Dossier LLCE — Guide Première &amp; Terminale</title>
+  <title>Dossier LLCE — Guide Première &amp; Terminale</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,7 +24,7 @@
     <div class="container topbar-inner">
       <a href="#accueil" class="brand">
         <span class="brand-badge">LLCE</span>
-        <span>Mon Dossier LLCE</span>
+        <span>Dossier LLCE</span>
       </a>
       <nav class="nav" aria-label="Navigation principale">
         <a href="#criteres">3 critères</a>
@@ -35,7 +42,7 @@
     <section id="accueil" class="hero">
       <div class="container">
         <p class="hero-tag">LLCER Anglais • Première &amp; Terminale</p>
-        <h1>Mon Dossier LLCE — Première &amp; Terminale</h1>
+        <h1>Dossier LLCE — Première &amp; Terminale</h1>
         <p class="hero-subtitle">
           Trouver un fil conducteur, relier des œuvres et des documents au programme, et préparer son dossier personnel pour l’oral du baccalauréat.
         </p>
@@ -104,21 +111,26 @@
         </p>
 
         <div class="level-filter">
-          <div id="level-tabs" class="tabs" role="tablist" aria-label="Filtrer par niveau">
-            <button class="tab active" data-level="all" role="tab" aria-selected="true">Tous les niveaux</button>
-            <button class="tab" data-level="premiere" role="tab" aria-selected="false">Première</button>
-            <button class="tab" data-level="terminale" role="tab" aria-selected="false">Terminale</button>
+          <div id="level-tabs" class="tabs" aria-label="Filtrer par niveau">
+            <button class="tab active" data-level="all" aria-pressed="true">Tous les niveaux</button>
+            <button class="tab" data-level="premiere" aria-pressed="false">Première</button>
+            <button class="tab" data-level="terminale" aria-pressed="false">Terminale</button>
           </div>
         </div>
 
         <div class="filters">
-          <div id="theme-tabs" class="tabs" role="tablist" aria-label="Filtrer par thématique">
-            <button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>
+          <div id="theme-tabs" class="tabs" aria-label="Filtrer par thématique">
+            <button class="tab active" data-theme="all" aria-pressed="true">Toutes les thématiques</button>
           </div>
           <div class="search-wrap">
             <label for="search-input" class="sr-only">Rechercher une piste, un pays ou un mot-clé</label>
             <input id="search-input" type="search" placeholder="Rechercher (ex : dystopie, migration, satire)..." />
           </div>
+        </div>
+
+        <div class="explorer-tools">
+          <p id="results-count" class="results-count" aria-live="polite" aria-atomic="true">Chargement des pistes...</p>
+          <button id="reset-filters" class="btn-link" type="button">Réinitialiser les filtres</button>
         </div>
 
         <div id="ideas-list">
@@ -252,5 +264,6 @@
   </footer>
 
   <script src="app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

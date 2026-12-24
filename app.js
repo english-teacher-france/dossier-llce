@@ -123,7 +123,7 @@ function renderWholeWorks() {
 function renderThemeTabs() {
   const tabsContainer = document.getElementById("theme-tabs");
   tabsContainer.innerHTML =
-    '<button class="tab active" data-theme="all" role="tab" aria-selected="true">Toutes les thématiques</button>';
+    '<button class="tab active" data-theme="all" aria-pressed="true">Toutes les thématiques</button>';
 
   const themesForLevel = getAllThemes().filter(
     (t) => activeLevel === "all" || t.niveau === activeLevel
@@ -133,8 +133,7 @@ function renderThemeTabs() {
     const btn = document.createElement("button");
     btn.className = "tab";
     btn.dataset.theme = theme.id;
-    btn.setAttribute("role", "tab");
-    btn.setAttribute("aria-selected", "false");
+    btn.setAttribute("aria-pressed", "false");
     const levelLabel = formatLevelLabel(theme.niveau);
     btn.textContent = `${levelLabel} • ${theme.title}`;
     tabsContainer.appendChild(btn);
@@ -143,7 +142,9 @@ function renderThemeTabs() {
 
 function renderIdeas() {
   const container = document.getElementById("ideas-list");
-  const query = searchQuery.trim().toLowerCase();
+  const normalizeSearch = (value) => String(value).normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+  const query = normalizeSearch(searchQuery.trim());
+  let visibleIdeaCount = 0;
   const allThemes = getAllThemes();
 
   const visibleThemes = allThemes.filter((theme) => {
@@ -157,11 +158,12 @@ function renderIdeas() {
       const ideasForTheme = appData.ideas.filter((item) => {
         if (item.theme !== theme.id) return false;
         if (!query) return true;
-        const haystack = `${formatLevelLabel(item.niveau)} ${theme.title} ${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint}`.toLowerCase();
-        return haystack.includes(query);
+        const searchableText = `${formatLevelLabel(item.niveau)} ${theme.title} ${item.country} ${item.title} ${item.axis} ${item.question} ${item.hint} ${(item.keywords || []).join(" ")}`;
+        return normalizeSearch(searchableText).includes(query);
       });
 
       if (!ideasForTheme.length) return "";
+      visibleIdeaCount += ideasForTheme.length;
 
       const levelLabel = formatLevelLabel(theme.niveau);
 
@@ -183,6 +185,7 @@ function renderIdeas() {
                 <h4 class="sujet-title">${escapeHtml(idea.title)}</h4>
                 <p class="sujet-question">«\u00A0${escapeHtml(idea.question)}\u00A0»</p>
                 <p class="sujet-conseil">${escapeHtml(idea.hint)}</p>
+                ${(idea.keywords && idea.keywords.length) ? `<p class="sujet-keywords"><strong>Keywords:</strong> ${idea.keywords.map((keyword) => `<span class="keyword-chip">${escapeHtml(keyword)}</span>`).join(" ")}</p>` : ""}
               </article>
             `
               )
@@ -193,6 +196,9 @@ function renderIdeas() {
     })
     .filter(Boolean)
     .join("");
+
+  const countLabel = visibleIdeaCount === 1 ? "piste affichée" : "pistes affichées";
+  document.getElementById("results-count").textContent = `${visibleIdeaCount} ${countLabel}`;
 
   if (!blocksHtml) {
     container.innerHTML = `<p>Aucune piste ne correspond à «\u00A0${escapeHtml(searchQuery)}\u00A0». Essaie un autre mot-clé ou réinitialise le filtre.</p>`;
@@ -211,7 +217,11 @@ function getSavedChecklist() {
 }
 
 function saveChecklist(state) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (error) {
+    console.warn("Impossible d’enregistrer la checklist dans le stockage local.", error);
+  }
 }
 
 function renderChecklist() {
@@ -250,10 +260,10 @@ function bindEvents() {
 
     document.querySelectorAll("#level-tabs .tab").forEach((t) => {
       t.classList.remove("active");
-      t.setAttribute("aria-selected", "false");
+      t.setAttribute("aria-pressed", "false");
     });
     btn.classList.add("active");
-    btn.setAttribute("aria-selected", "true");
+    btn.setAttribute("aria-pressed", "true");
 
     activeLevel = btn.dataset.level;
     activeTheme = "all";
@@ -267,12 +277,26 @@ function bindEvents() {
 
     document.querySelectorAll("#theme-tabs .tab").forEach((t) => {
       t.classList.remove("active");
-      t.setAttribute("aria-selected", "false");
+      t.setAttribute("aria-pressed", "false");
     });
     btn.classList.add("active");
-    btn.setAttribute("aria-selected", "true");
+    btn.setAttribute("aria-pressed", "true");
 
     activeTheme = btn.dataset.theme;
+    renderIdeas();
+  });
+
+  document.getElementById("reset-filters").addEventListener("click", () => {
+    activeLevel = "all";
+    activeTheme = "all";
+    searchQuery = "";
+    document.getElementById("search-input").value = "";
+    document.querySelectorAll("#level-tabs .tab").forEach((button) => {
+      const active = button.dataset.level === "all";
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    renderThemeTabs();
     renderIdeas();
   });
 
@@ -292,7 +316,11 @@ function bindEvents() {
   });
 
   document.getElementById("reset-checklist").addEventListener("click", () => {
-    localStorage.removeItem(STORAGE_KEY);
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (error) {
+      console.warn("Impossible de supprimer la checklist du stockage local.", error);
+    }
     renderChecklist();
   });
 }
