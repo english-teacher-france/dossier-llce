@@ -200,11 +200,6 @@ body {
   margin: 0 0 10px;
 }
 
-.section h3.subsection-title {
-  font-size: 1.25rem;
-  margin: 36px 0 12px;
-}
-
 .section-lead {
   color: var(--muted);
   max-width: 760px;
@@ -212,15 +207,10 @@ body {
 }
 
 /* Grids & Cards */
-.grid-2,
 .grid-3,
 .grid-4 {
   display: grid;
   gap: 18px;
-}
-
-.grid-2 {
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 
 .grid-3 {
@@ -319,6 +309,59 @@ body {
   border: 1px solid var(--border);
   font-size: 0.95rem;
   background: var(--surface);
+}
+
+
+.explorer-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: -8px 0 18px;
+}
+
+.results-count {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.sujet-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.sujet-keywords strong {
+  margin-right: 2px;
+}
+
+.keyword-chip {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* Visible keyboard focus for every interactive control */
+a:focus-visible,
+button:focus-visible,
+.tab:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+details:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 /* Thématiques & Sujets */
@@ -630,15 +673,143 @@ body {
 
 @media (max-width: 640px) {
   .topbar-inner {
-    flex-direction: column;
-    padding: 10px 20px;
+    flex-direction: row;
+    min-height: 48px;
+    padding: 5px 16px;
+    gap: 8px;
+  }
+  .brand {
+    gap: 6px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  .brand-badge {
+    padding: 3px 7px;
+    font-size: 0.75rem;
   }
   .nav {
-    justify-content: center;
-    gap: 10px 16px;
+    justify-content: flex-end;
+    gap: 4px 10px;
+    max-height: 38px;
+    overflow-y: auto;
+  }
+  .nav a {
+    font-size: 0.78rem;
   }
   .search-wrap,
   .search-wrap input {
     width: 100%;
+  }
+}
+
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: #111 !important;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+
+  .topbar,
+  .nav,
+  .hero-actions,
+  .level-filter,
+  .filters,
+  .explorer-tools,
+  button,
+  .btn,
+  .btn-link {
+    display: none !important;
+  }
+
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+
+  .hero,
+  .section,
+  .section-alt,
+  .card,
+  .mini-card,
+  .sujet-card,
+  .works-accordion,
+  .works-level,
+  .compare-card,
+  .tip-box,
+  .check-item {
+    background: #fff !important;
+    color: #111 !important;
+    box-shadow: none !important;
+  }
+
+  .hero,
+  .section {
+    padding: 18px 0;
+  }
+
+  .section-alt,
+  .hero,
+  .card,
+  .mini-card,
+  .sujet-card,
+  .works-level,
+  .compare-card,
+  .check-item {
+    border-color: #bbb !important;
+  }
+
+  .hero h1, .section h2, .theme-header h3, .sujet-title,
+  .sujet-question, .works-level-header h3, .card h3, .mini-card h3 {
+    color: #111 !important;
+  }
+
+  .theme-block, .theme-header, .sujets-grid,
+  .sujet-card, .card, .mini-card, .check-item, .works-level,
+  .compare-card, .tip-box, .works-type li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .theme-block, .sujet-card, .check-item {
+    margin-bottom: 10px;
+  }
+
+  .sujets-grid, .checklist-grid, .grid-3, .grid-4, .works-columns {
+    display: block;
+  }
+
+  .sujet-card, .check-item, .card, .mini-card, .works-level {
+    margin: 0 0 10px;
+  }
+
+  .works-accordion-content,
+  .works-accordion:not([open]) > .works-accordion-content {
+    display: block !important;
+    padding: 10px 0;
+  }
+
+  .works-accordion-summary::after {
+    display: none;
+  }
+
+  .badge, .keyword-chip {
+    background: #fff !important;
+    color: #111 !important;
+    border: 1px solid #999 !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+
+  .footer {
+    border-color: #bbb;
   }
 }
