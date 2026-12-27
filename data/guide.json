@@ -338,9 +338,9 @@
       "texte": "Ma question met-elle en tension des points de vue et appelle-t-elle une réponse nuancée en anglais plutôt qu’un simple résumé ?"
     },
     {
-      "id": "corpus-6-8",
+      "id": "corpus-4-6",
       "titre": "Volume du corpus",
-      "texte": "Mon dossier contient-il bien entre 6 et 8 documents textuels et/ou iconographiques ?"
+      "texte": "Mon dossier contient-il bien entre 4 et 6 documents textuels et/ou iconographiques ?"
     },
     {
       "id": "oeuvre-integrale",
@@ -350,7 +350,7 @@
     {
       "id": "equilibre-textes",
       "titre": "Équilibre des documents",
-      "texte": "Ai-je au moins deux textes littéraires (sans me limiter au roman), au moins un texte non littéraire et au plus deux œuvres d’art visuel ?"
+      "texte": "Ai-je au moins un texte littéraire (qui peut être un extrait de l’œuvre intégrale obligatoire), au moins un texte non littéraire et au plus deux œuvres d’art visuel ?"
     },
     {
       "id": "mise-en-relation",
